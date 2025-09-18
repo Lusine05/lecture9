@@ -1,0 +1,8 @@
+{
+  "users": [
+    { "id": 101, "name": "Hayk", "age": 20, "level": "junior", "salary": 300000 },
+    { "id": 102, "name": "Ashot", "age": 34, "level": "junior", "salary": 320000 },
+    { "id": 103, "name": "Lusine", "age": 21, "level": "middle", "salary": 450000 },
+    { "id": 104, "name": "Armen", "age": 45, "level": "senior", "salary": 700000 }
+  ]
+}
