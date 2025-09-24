@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "David",
+      "age": 42
+    },
+    {
+      "id": "2",
+      "name": "Klaus",
+      "age": 24
+    },
+    {
+      "id": "2c30",
+      "name": "Meri",
+      "age": 12
+    },
+    {
+      "id": "0444",
+      "name": "Lusine",
+      "age": "20"
+    },
+    {
+      "id": "229c",
+      "name": "Lusine",
+      "age": "34"
+    }
+  ]
+}
